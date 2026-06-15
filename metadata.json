@@ -1,0 +1,6 @@
+{
+  "name": "ROGER SHOP - Haute Parfumerie",
+  "description": "Un salon virtuel de haute parfumerie interactive pour la Maison ROGER. Découvrez des fragrances d'exception, testez le simulateur de sillage, et configurez votre flacon gravé d'élite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
